@@ -1,12 +1,13 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 5,
-  "stand": "2026-11-30T16:00:00Z",
+  "nummer": 6,
+  "stand": "2026-11-30T20:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
       "name": "F. Klangmacher",
+      "kennung": [ "vst3:6E2B91C43D7A4F58B1E0925C47F3A86D" ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
       "webseite": "https://github.com/becauseofreasons/f-klangmacher",
@@ -40,6 +41,7 @@
     {
       "id": "tiracon",
       "name": "Tiracon",
+      "kennung": [ "vst3:5A7C3E218B4F4D19A62E7F031D9B6C45" ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
       "webseite": "https://github.com/becauseofreasons/tiracon",
@@ -73,6 +75,7 @@
     {
       "id": "8-bus",
       "name": "8-Bus",
+      "kennung": [ "vst3:706C89016EE443E8AED8949354722840" ],
       "projekt": "BecauseOfReasons",
       "art": "effekt",
       "webseite": "https://github.com/becauseofreasons/8-Bus",
@@ -145,6 +148,382 @@
               "entpackt": 384455196,
               "teile": [ { "aus": "Surge Synth Team/SurgeXTData", "ziel": "daten", "name": "Surge XT" } ] }
           ]
+        }
+      }
+    },
+    {
+      "id": "dexed",
+      "name": "Dexed",
+      "projekt": "Digital Suburban (Pascal Gauthier)",
+      "art": "instrument",
+      "webseite": "https://asb2m10.github.io/dexed/",
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/asb2m10/dexed/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "FM-Synthesizer im Stil der 80er mit sechs Operatoren und 32 Algorithmen; liest Klangbänke im SysEx-Format und bringt viele Bänke mit.",
+        "en": "80s-style FM synthesizer with six operators and 32 algorithms; reads SysEx sound banks and ships with many banks."
+      },
+      "version": "1.1.1",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB4447534244657864"
+      ],
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-lnx.zip",
+              "art": "zip",
+              "groesse": 10448230,
+              "blake2b": "78226423fa44fea6783f560214917d9979840c445c13777f3c8294570be7df7e",
+              "entpackt": 24589197,
+              "teile": [
+                {
+                  "aus": "Dexed.vst3",
+                  "ziel": "vst3",
+                  "name": "Dexed.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/asb2m10/dexed/releases/download/v1.1.1/Dexed-1.1.1-win.zip",
+              "art": "zip",
+              "groesse": 12355520,
+              "blake2b": "021ec60a9ac33450225356dbb89f33c0c6823e9d41541464c8c0cb89a6e19c39",
+              "entpackt": 27777604,
+              "teile": [
+                {
+                  "aus": "Dexed.vst3",
+                  "ziel": "vst3",
+                  "name": "Dexed.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "odin2",
+      "name": "Odin 2",
+      "projekt": "The Wave Warden",
+      "art": "instrument",
+      "webseite": "https://github.com/TheWaveWarden/odin2",
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/TheWaveWarden/odin2/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Polyphoner Synthesizer mit drei Oszillatoren, zwei Filtern, Modulationsmatrix, Arpeggiator und Effekten; analoge, Wavetable-, FM- und Chiptune-Klänge.",
+        "en": "Polyphonic synthesizer with three oscillators, two filters, a modulation matrix, arpeggiator and effects; analog, wavetable, FM and chiptune sounds."
+      },
+      "version": "2.4.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1Linux.zip",
+              "art": "zip",
+              "groesse": 66588004,
+              "blake2b": "a5b7920a60fb60e2ce32dae1fb1a3ce04569f9f6b5f34aa7f35a73d837add729",
+              "entpackt": 118318889,
+              "teile": [
+                {
+                  "aus": "Odin2.vst3",
+                  "ziel": "vst3",
+                  "name": "Odin2.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/TheWaveWarden/odin2/releases/download/NightlyDevel/Odin2.4.1WinInstaller.exe",
+            "groesse": 40936418,
+            "blake2b": "153839ba60bb2d49156bcfedbcae176c2ac928e344b0638afd0f0a57edfca9d0",
+            "datei": "Odin2.4.1WinInstaller.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "cardinal",
+      "name": "Cardinal",
+      "projekt": "DISTRHO",
+      "art": "instrument",
+      "webseite": "https://cardinal.kx.studio/",
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/DISTRHO/Cardinal/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Modulares Synthesizer-System als Plugin mit Hunderten freier Module, die sich beliebig verkabeln lassen; hat Audio-Eingänge und dient so auch als Effekt.",
+        "en": "Modular synthesizer system as a plugin with hundreds of free modules to patch freely; it has audio inputs, so it works as an effect too."
+      },
+      "version": "26.02",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/DISTRHO/Cardinal/releases/download/26.02/Cardinal-linux-x86_64-26.02.tar.gz",
+              "art": "tar.gz",
+              "groesse": 1113893699,
+              "blake2b": "fe415562760fb02d936a2326e687dc9d83b1e71fd879648935db95e2c49f54f0",
+              "entpackt": 3174325545,
+              "teile": [
+                {
+                  "aus": "Cardinal.vst3",
+                  "ziel": "vst3",
+                  "name": "Cardinal.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/DISTRHO/Cardinal/releases/download/26.02/Cardinal-win64-26.02.zip",
+              "art": "zip",
+              "groesse": 1146920345,
+              "blake2b": "b33ca796f2273c20e42a71f4a5b4207d65eed7be1999742a927c3966875925d4",
+              "entpackt": 3529496687,
+              "teile": [
+                {
+                  "aus": "Cardinal.vst3",
+                  "ziel": "vst3",
+                  "name": "Cardinal.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "sfizz",
+      "name": "sfizz",
+      "projekt": "SFZTools",
+      "art": "instrument",
+      "webseite": "https://sfz.tools/sfizz/",
+      "lizenz": {
+        "spdx": "BSD-2-Clause",
+        "name": "BSD 2-Clause License",
+        "url": "https://github.com/sfztools/sfizz-ui/blob/develop/LICENSE"
+      },
+      "text": {
+        "de": "Sampler für Instrumente im offenen SFZ-Format; spielt auch große Bibliotheken direkt von der Platte. Die Klangbibliotheken lädt man selbst.",
+        "en": "Sampler for instruments in the open SFZ format; streams even large libraries from disk. Sound libraries are loaded separately."
+      },
+      "version": "1.2.3",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/sfztools/sfizz-ui/releases/download/1.2.3/sfizz-1.2.3-win64.exe",
+            "groesse": 3626650,
+            "blake2b": "999aa8dcf361b0e67d96c13e89e6a81f672f43b6bdd42000a7ac0dd2d1e133e6",
+            "datei": "sfizz-1.2.3-win64.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "ripplerx",
+      "name": "RipplerX",
+      "projekt": "tiagolr",
+      "art": "instrument",
+      "webseite": "https://github.com/tiagolr/ripplerx",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/tiagolr/ripplerx/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Physikalisch modellierter Synthesizer: zwei gekoppelte Resonatoren, angeregt von Schlegel und Rauschen, für Schlag-, Saiten-, Membran- und Glockenklänge.",
+        "en": "Physically modeled synthesizer: two coupled resonators, excited by a mallet and noise, for percussive, string, membrane and bell sounds."
+      },
+      "version": "1.5.19",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB54696C7252697078"
+      ],
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-linux-v1.5.19.zip",
+              "art": "zip",
+              "groesse": 6379092,
+              "blake2b": "814e82d3b4993783702e7001816b118dcfca8286e1f3ec022391a81c17c29753",
+              "entpackt": 16415919,
+              "teile": [
+                {
+                  "aus": "ripplerx-linux/VST3/RipplerX.vst3",
+                  "ziel": "vst3",
+                  "name": "RipplerX.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/tiagolr/ripplerx/releases/download/v1.5.19/ripplerx-win-v1.5.19.zip",
+              "art": "zip",
+              "groesse": 6929945,
+              "blake2b": "7fa83fe1be2aecba27240037f6957b95fa142e648cc4bd92270a86628b3d4672",
+              "entpackt": 16096989,
+              "teile": [
+                {
+                  "aus": "ripplerx-win/VST3/RipplerX.vst3",
+                  "ziel": "vst3",
+                  "name": "RipplerX.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "dragonfly-reverb",
+      "name": "Dragonfly Reverb",
+      "projekt": "Michael Willis",
+      "art": "effekt",
+      "webseite": "https://michaelwillis.github.io/dragonfly-reverb",
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/michaelwillis/dragonfly-reverb/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Vier Hallgeräte als eigene Plugins: Saal, Raum, Platte und frühe Reflexionen, mit vielen Voreinstellungen.",
+        "en": "Four reverbs as separate plugins: hall, room, plate and early reflections, with many presets."
+      },
+      "version": "3.2.10",
+      "plattformen": {
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-win64.zip",
+              "art": "zip",
+              "groesse": 22447365,
+              "blake2b": "12ef0198200333449b2eb436fab54942fa466f14fb825ed5a2700933123ae1b6",
+              "entpackt": 72177344,
+              "teile": [
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyEarlyReflections.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyHallReverb.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyPlateReverb.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyRoomReverb.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "chow-tape-model",
+      "name": "CHOW Tape Model",
+      "projekt": "Chowdhury DSP",
+      "art": "effekt",
+      "webseite": "https://github.com/jatinchowdhury18/AnalogTapeModel",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Physikalisches Modell einer Bandmaschine: Sättigung, Magnetisierung, Bandverluste, Gleichlaufschwankungen und Kompression.",
+        "en": "Physical model of a reel-to-reel tape machine: saturation, magnetic hysteresis, tape loss, wow and flutter, and compression."
+      },
+      "version": "2.11.4",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Win-64bit-2.11.4.exe",
+            "groesse": 10646528,
+            "blake2b": "0ba9951175bdd8c2d4757d66c4dd5d17f1798928f39d5b216ca0e5fb9c5aaf1e",
+            "datei": "ChowTapeModel-Win-64bit-2.11.4.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "chow-centaur",
+      "name": "ChowCentaur",
+      "projekt": "Chowdhury DSP",
+      "art": "effekt",
+      "webseite": "https://github.com/jatinchowdhury18/KlonCentaur",
+      "lizenz": {
+        "spdx": "BSD-3-Clause",
+        "name": "BSD 3-Clause License",
+        "url": "https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Transparentes Overdrive-Pedal, schaltungsnah nachgebildet; wahlweise klassisch berechnet oder über ein neuronales Netz.",
+        "en": "Transparent overdrive pedal modeled from its circuit; computed either traditionally or with a neural network."
+      },
+      "version": "1.4.0",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Win-1.4.0.exe",
+            "groesse": 9005563,
+            "blake2b": "0c1d34eb2c6e3e1204c3068781fc4901f0752974fcf03aedf8ad67313bd6df6f",
+            "datei": "ChowCentaur-Win-1.4.0.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "chowmatrix",
+      "name": "ChowMatrix",
+      "projekt": "Chowdhury DSP",
+      "art": "effekt",
+      "webseite": "https://github.com/Chowdhury-DSP/ChowMatrix",
+      "lizenz": {
+        "spdx": "BSD-3-Clause",
+        "name": "BSD 3-Clause License",
+        "url": "https://github.com/Chowdhury-DSP/ChowMatrix/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Delay, dessen Verzögerungsleitungen sich zu einem verzweigten Baum anordnen lassen; jede mit eigenem Filter, Sättigung und Modulation.",
+        "en": "Delay whose delay lines branch into a tree; each with its own filter, distortion and modulation."
+      },
+      "version": "1.3.0",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Win-1.3.0.exe",
+            "groesse": 7958887,
+            "blake2b": "f585c5e1d341bef8031beb757850a4416ff8b0ae13189c2f8078e8c974ccda02",
+            "datei": "ChowMatrix-Win-1.3.0.exe"
+          }
         }
       }
     }
