@@ -1,8 +1,8 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 8,
-  "stand": "2026-11-30T23:00:00Z",
+  "nummer": 9,
+  "stand": "2026-12-01T00:30:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
@@ -12,6 +12,7 @@
       ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
+      "kategorie": "emulation",
       "webseite": "https://github.com/becauseofreasons/f-klangmacher",
       "lizenz": {
         "spdx": "MIT",
@@ -70,6 +71,7 @@
       ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
+      "kategorie": "emulation",
       "webseite": "https://github.com/becauseofreasons/tiracon",
       "lizenz": {
         "spdx": "MIT",
@@ -128,6 +130,7 @@
       ],
       "projekt": "BecauseOfReasons",
       "art": "effekt",
+      "kategorie": "kanalzug",
       "webseite": "https://github.com/becauseofreasons/8-Bus",
       "lizenz": {
         "spdx": "MIT",
@@ -183,6 +186,7 @@
       "name": "Surge XT",
       "projekt": "Surge Synth Team",
       "art": "instrument",
+      "kategorie": "synthesizer",
       "webseite": "https://surge-synthesizer.github.io/",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -276,6 +280,7 @@
       "name": "Dexed",
       "projekt": "Digital Suburban (Pascal Gauthier)",
       "art": "instrument",
+      "kategorie": "synthesizer",
       "webseite": "https://asb2m10.github.io/dexed/",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -334,6 +339,7 @@
       "name": "Odin 2",
       "projekt": "The Wave Warden",
       "art": "instrument",
+      "kategorie": "synthesizer",
       "webseite": "https://github.com/TheWaveWarden/odin2",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -379,6 +385,7 @@
       "name": "OB-Xf",
       "projekt": "Surge Synth Team",
       "art": "instrument",
+      "kategorie": "emulation",
       "webseite": "https://github.com/surge-synthesizer/OB-Xf",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -434,6 +441,7 @@
       "name": "Cardinal",
       "projekt": "DISTRHO",
       "art": "instrument",
+      "kategorie": "modular",
       "webseite": "https://cardinal.kx.studio/",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -489,6 +497,7 @@
       "name": "sfizz",
       "projekt": "SFZTools",
       "art": "instrument",
+      "kategorie": "sampler",
       "webseite": "https://sfz.tools/sfizz/",
       "lizenz": {
         "spdx": "BSD-2-Clause",
@@ -516,6 +525,7 @@
       "name": "RipplerX",
       "projekt": "tiagolr",
       "art": "instrument",
+      "kategorie": "synthesizer",
       "webseite": "https://github.com/tiagolr/ripplerx",
       "lizenz": {
         "spdx": "GPL-3.0-only",
@@ -574,6 +584,7 @@
       "name": "Dragonfly Reverb",
       "projekt": "Michael Willis",
       "art": "effekt",
+      "kategorie": "hall",
       "webseite": "https://michaelwillis.github.io/dragonfly-reverb",
       "lizenz": {
         "spdx": "GPL-3.0-or-later",
@@ -659,6 +670,7 @@
       "name": "CHOW Tape Model",
       "projekt": "Chowdhury DSP",
       "art": "effekt",
+      "kategorie": "verzerrung",
       "webseite": "https://github.com/jatinchowdhury18/AnalogTapeModel",
       "lizenz": {
         "spdx": "GPL-3.0-only",
@@ -694,6 +706,7 @@
       "name": "ChowCentaur",
       "projekt": "Chowdhury DSP",
       "art": "effekt",
+      "kategorie": "verzerrung",
       "webseite": "https://github.com/jatinchowdhury18/KlonCentaur",
       "lizenz": {
         "spdx": "BSD-3-Clause",
@@ -729,6 +742,7 @@
       "name": "ChowMatrix",
       "projekt": "Chowdhury DSP",
       "art": "effekt",
+      "kategorie": "delay",
       "webseite": "https://github.com/Chowdhury-DSP/ChowMatrix",
       "lizenz": {
         "spdx": "BSD-3-Clause",
@@ -770,6 +784,7 @@
       ],
       "projekt": "Airwindows / airwin2rack",
       "art": "effekt",
+      "kategorie": "sammlung",
       "webseite": "https://github.com/baconpaul/airwin2rack",
       "lizenz": {
         "spdx": "GPL-3.0-only",
