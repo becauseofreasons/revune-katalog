@@ -1,17 +1,23 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 6,
-  "stand": "2026-11-30T20:00:00Z",
+  "nummer": 7,
+  "stand": "2026-11-30T22:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
       "name": "F. Klangmacher",
-      "kennung": [ "vst3:6E2B91C43D7A4F58B1E0925C47F3A86D" ],
+      "kennung": [
+        "vst3:6E2B91C43D7A4F58B1E0925C47F3A86D"
+      ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
       "webseite": "https://github.com/becauseofreasons/f-klangmacher",
-      "lizenz": { "spdx": "MIT", "name": "MIT License", "url": "https://github.com/becauseofreasons/f-klangmacher/blob/main/LICENSE" },
+      "lizenz": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/becauseofreasons/f-klangmacher/blob/main/LICENSE"
+      },
       "text": {
         "de": "Kombi-Keyboard von 1979 als schaltungsnahe Emulation: Poli, Strings und Mono-Synthesizer spielen gleichzeitig.",
         "en": "A 1979 combo keyboard as a circuit-level emulation: Poly, Strings and a mono synthesizer play at once."
@@ -20,20 +26,38 @@
       "plattformen": {
         "linux-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-linux.zip",
-              "art": "zip", "groesse": 605769,
+            {
+              "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-linux.zip",
+              "art": "zip",
+              "groesse": 605769,
               "blake2b": "faab476309de2d0b7db9f708095ec27b62d1b39dabbf2fda359d990c3d57364a",
               "entpackt": 1621369,
-              "teile": [ { "aus": "FKlangmacher.vst3", "ziel": "vst3", "name": "FKlangmacher.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "FKlangmacher.vst3",
+                  "ziel": "vst3",
+                  "name": "FKlangmacher.vst3"
+                }
+              ]
+            }
           ]
         },
         "windows-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-windows.zip",
-              "art": "zip", "groesse": 1914915,
+            {
+              "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-windows.zip",
+              "art": "zip",
+              "groesse": 1914915,
               "blake2b": "b24a244c4602335952eef5a729c44248410c64d4efa2018acfdef10192b65269",
               "entpackt": 4957636,
-              "teile": [ { "aus": "FKlangmacher.vst3", "ziel": "vst3", "name": "FKlangmacher.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "FKlangmacher.vst3",
+                  "ziel": "vst3",
+                  "name": "FKlangmacher.vst3"
+                }
+              ]
+            }
           ]
         }
       }
@@ -41,11 +65,17 @@
     {
       "id": "tiracon",
       "name": "Tiracon",
-      "kennung": [ "vst3:5A7C3E218B4F4D19A62E7F031D9B6C45" ],
+      "kennung": [
+        "vst3:5A7C3E218B4F4D19A62E7F031D9B6C45"
+      ],
       "projekt": "BecauseOfReasons",
       "art": "instrument",
       "webseite": "https://github.com/becauseofreasons/tiracon",
-      "lizenz": { "spdx": "MIT", "name": "MIT License", "url": "https://github.com/becauseofreasons/tiracon/blob/main/LICENSE" },
+      "lizenz": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/becauseofreasons/tiracon/blob/main/LICENSE"
+      },
       "text": {
         "de": "Emulation des Tiracon 6V, eines sechsstimmigen Analogsynthesizers aus der DDR: Original-Firmware auf einem emulierten Z80 und ein Modell der analogen Stimmen.",
         "en": "Emulation of the Tiracon 6V, a six-voice analog synthesizer from the GDR: original firmware on an emulated Z80 plus a model of the analog voices."
@@ -54,20 +84,38 @@
       "plattformen": {
         "linux-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-linux.zip",
-              "art": "zip", "groesse": 724845,
+            {
+              "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-linux.zip",
+              "art": "zip",
+              "groesse": 724845,
               "blake2b": "60b78c64bfa4ac4d0d3eaa63b77e005b1a1c9fc5610d6bdb0eb3df6a28daa8b9",
               "entpackt": 1970520,
-              "teile": [ { "aus": "Tiracon.vst3", "ziel": "vst3", "name": "Tiracon.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "Tiracon.vst3",
+                  "ziel": "vst3",
+                  "name": "Tiracon.vst3"
+                }
+              ]
+            }
           ]
         },
         "windows-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-windows.zip",
-              "art": "zip", "groesse": 2139799,
+            {
+              "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-windows.zip",
+              "art": "zip",
+              "groesse": 2139799,
               "blake2b": "b532312bb1cb3b03d18ac40d7a5f5e1cb10c93e8107b028cac963112a0e35547",
               "entpackt": 5507694,
-              "teile": [ { "aus": "Tiracon.vst3", "ziel": "vst3", "name": "Tiracon.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "Tiracon.vst3",
+                  "ziel": "vst3",
+                  "name": "Tiracon.vst3"
+                }
+              ]
+            }
           ]
         }
       }
@@ -75,11 +123,17 @@
     {
       "id": "8-bus",
       "name": "8-Bus",
-      "kennung": [ "vst3:706C89016EE443E8AED8949354722840" ],
+      "kennung": [
+        "vst3:706C89016EE443E8AED8949354722840"
+      ],
       "projekt": "BecauseOfReasons",
       "art": "effekt",
       "webseite": "https://github.com/becauseofreasons/8-Bus",
-      "lizenz": { "spdx": "MIT", "name": "MIT License", "url": "https://github.com/becauseofreasons/8-Bus/blob/main/LICENSE" },
+      "lizenz": {
+        "spdx": "MIT",
+        "name": "MIT License",
+        "url": "https://github.com/becauseofreasons/8-Bus/blob/main/LICENSE"
+      },
       "text": {
         "de": "Kanalzug eines analogen 8-Bus-Pults der 90er als schaltungsnahe Emulation: bis zu acht Kanalzüge hintereinander je Instanz.",
         "en": "Channel strip of a 90s analog 8-bus console as a circuit-level emulation: up to eight strips in series per instance."
@@ -88,20 +142,38 @@
       "plattformen": {
         "linux-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/8-Bus/releases/download/v1.0.0/8-Bus-1.0.0-Linux.zip",
-              "art": "zip", "groesse": 631259,
+            {
+              "url": "https://github.com/becauseofreasons/8-Bus/releases/download/v1.0.0/8-Bus-1.0.0-Linux.zip",
+              "art": "zip",
+              "groesse": 631259,
               "blake2b": "ccf94c53129dc6d9711ac139a80b9c5216bc3bbaa6f47f0cb7c0013ea140088d",
               "entpackt": 1721089,
-              "teile": [ { "aus": "8-Bus.vst3", "ziel": "vst3", "name": "8-Bus.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "8-Bus.vst3",
+                  "ziel": "vst3",
+                  "name": "8-Bus.vst3"
+                }
+              ]
+            }
           ]
         },
         "windows-x64": {
           "downloads": [
-            { "url": "https://github.com/becauseofreasons/8-Bus/releases/download/v1.0.0/8-Bus-1.0.0-Windows.zip",
-              "art": "zip", "groesse": 1956849,
+            {
+              "url": "https://github.com/becauseofreasons/8-Bus/releases/download/v1.0.0/8-Bus-1.0.0-Windows.zip",
+              "art": "zip",
+              "groesse": 1956849,
               "blake2b": "a14f4c43c6220c8a18e9ad5389376c3507de2db528e60da6944261446d6dbcea",
               "entpackt": 5115952,
-              "teile": [ { "aus": "8-Bus.vst3", "ziel": "vst3", "name": "8-Bus.vst3" } ] }
+              "teile": [
+                {
+                  "aus": "8-Bus.vst3",
+                  "ziel": "vst3",
+                  "name": "8-Bus.vst3"
+                }
+              ]
+            }
           ]
         }
       }
@@ -112,7 +184,11 @@
       "projekt": "Surge Synth Team",
       "art": "instrument",
       "webseite": "https://surge-synthesizer.github.io/",
-      "lizenz": { "spdx": "GPL-3.0-or-later", "name": "GNU General Public License 3.0", "url": "https://github.com/surge-synthesizer/surge/blob/main/LICENSE" },
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/surge-synthesizer/surge/blob/main/LICENSE"
+      },
       "text": {
         "de": "Hybrider Synthesizer mit Wavetable-, FM- und virtuell-analogen Oszillatoren, vielen Filtern und Effekten und über 2000 Presets. Dazu kommt „Surge XT Effects“ mit allen Effekten als eigenes Plugin.",
         "en": "Hybrid synthesizer with wavetable, FM and virtual-analog oscillators, many filters and effects and more than 2000 presets. Comes with “Surge XT Effects”, all effects as a separate plugin."
@@ -121,32 +197,76 @@
       "plattformen": {
         "linux-x64": {
           "downloads": [
-            { "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz",
-              "art": "tar.gz", "groesse": 97294804,
+            {
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-linux-1.3.4-pluginsonly.tar.gz",
+              "art": "tar.gz",
+              "groesse": 97294804,
               "blake2b": "6890b2b83fabaa587b5aa8700712ab2d13f4862dd0ee2f456c29adf9fac2e024",
               "entpackt": 235236284,
-              "teile": [ { "aus": "Surge XT.vst3", "ziel": "vst3", "name": "Surge XT.vst3" },
-                         { "aus": "Surge XT Effects.vst3", "ziel": "vst3", "name": "Surge XT Effects.vst3" } ] },
-            { "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-portable-content-1.3.4.tar.gz",
-              "art": "tar.gz", "groesse": 252763750,
+              "teile": [
+                {
+                  "aus": "Surge XT.vst3",
+                  "ziel": "vst3",
+                  "name": "Surge XT.vst3"
+                },
+                {
+                  "aus": "Surge XT Effects.vst3",
+                  "ziel": "vst3",
+                  "name": "Surge XT Effects.vst3"
+                }
+              ]
+            },
+            {
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-portable-content-1.3.4.tar.gz",
+              "art": "tar.gz",
+              "groesse": 252763750,
               "blake2b": "28f2ae3b020266b9a73ee05095cc672e2243f35c0e96383676e2e5be0356b7aa",
               "entpackt": 384455196,
-              "teile": [ { "aus": "Surge Synth Team/SurgeXTData", "ziel": "daten", "name": "Surge XT" } ] }
+              "teile": [
+                {
+                  "aus": "Surge Synth Team/SurgeXTData",
+                  "ziel": "daten",
+                  "name": "Surge XT"
+                }
+              ]
+            }
           ]
         },
         "windows-x64": {
           "downloads": [
-            { "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
-              "art": "zip", "groesse": 49093875,
+            {
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-win64-1.3.4-pluginsonly.zip",
+              "art": "zip",
+              "groesse": 49093875,
               "blake2b": "910d9a2c4ee9530f9f716d866c4d9e2a7080895549f30f6ecdd266cfb48e4bf4",
               "entpackt": 114869827,
-              "teile": [ { "aus": "Surge XT.vst3", "ziel": "vst3", "name": "Surge XT.vst3" },
-                         { "aus": "Surge XT Effects.vst3", "ziel": "vst3", "name": "Surge XT Effects.vst3" } ] },
-            { "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-portable-content-1.3.4.tar.gz",
-              "art": "tar.gz", "groesse": 252763750,
+              "teile": [
+                {
+                  "aus": "Surge XT.vst3",
+                  "ziel": "vst3",
+                  "name": "Surge XT.vst3"
+                },
+                {
+                  "aus": "Surge XT Effects.vst3",
+                  "ziel": "vst3",
+                  "name": "Surge XT Effects.vst3"
+                }
+              ]
+            },
+            {
+              "url": "https://github.com/surge-synthesizer/releases-xt/releases/download/1.3.4/surge-xt-portable-content-1.3.4.tar.gz",
+              "art": "tar.gz",
+              "groesse": 252763750,
               "blake2b": "28f2ae3b020266b9a73ee05095cc672e2243f35c0e96383676e2e5be0356b7aa",
               "entpackt": 384455196,
-              "teile": [ { "aus": "Surge Synth Team/SurgeXTData", "ziel": "daten", "name": "Surge XT" } ] }
+              "teile": [
+                {
+                  "aus": "Surge Synth Team/SurgeXTData",
+                  "ziel": "daten",
+                  "name": "Surge XT"
+                }
+              ]
+            }
           ]
         }
       }
@@ -251,6 +371,61 @@
             "blake2b": "153839ba60bb2d49156bcfedbcae176c2ac928e344b0638afd0f0a57edfca9d0",
             "datei": "Odin2.4.1WinInstaller.exe"
           }
+        }
+      }
+    },
+    {
+      "id": "ob-xf",
+      "name": "OB-Xf",
+      "projekt": "Surge Synth Team",
+      "art": "instrument",
+      "webseite": "https://github.com/surge-synthesizer/OB-Xf",
+      "lizenz": {
+        "spdx": "GPL-3.0-or-later",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Virtuell-analoger Polysynth im Stil der frühen 80er mit zwei Oszillatoren, stufenlos überblendbarem Multimode-Filter und leichter Verstimmung je Stimme.",
+        "en": "Early-80s-style virtual analog polysynth with two oscillators, a continuously blendable multimode filter and subtle per-voice detuning."
+      },
+      "version": "1.0.3",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Linux-v1.0.3.zip",
+              "art": "zip",
+              "groesse": 21867343,
+              "blake2b": "a77fab4e0705b806dfd0862d0b874468c7ef391728fb0cb0296b013aae219427",
+              "entpackt": 58979009,
+              "teile": [
+                {
+                  "aus": "obxf_products/OB-Xf.vst3",
+                  "ziel": "vst3",
+                  "name": "OB-Xf.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/surge-synthesizer/OB-Xf/releases/download/v1.0.3/ob-xf-Windows-v1.0.3.zip",
+              "art": "zip",
+              "groesse": 9222959,
+              "blake2b": "d2037556e9338222068d12c3903ffbc80f4650a0172c669ad7d70c38b603b8ff",
+              "entpackt": 24535992,
+              "teile": [
+                {
+                  "aus": "obxf_products/OB-Xf.vst3",
+                  "ziel": "vst3",
+                  "name": "OB-Xf.vst3"
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -443,6 +618,39 @@
               ]
             }
           ]
+        },
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/michaelwillis/dragonfly-reverb/releases/download/3.2.10/dragonfly-reverb-3.2.10-linux-x86_64.tar.xz",
+              "art": "tar.xz",
+              "groesse": 2267368,
+              "blake2b": "4c2530a03d3666b57a064916267af43fc84b19ef1278c20665e3f94969e82b8e",
+              "entpackt": 56494744,
+              "teile": [
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyEarlyReflections.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyEarlyReflections.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyHallReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyHallReverb.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyPlateReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyPlateReverb.vst3"
+                },
+                {
+                  "aus": "dragonfly-reverb-3.2.10/DragonflyRoomReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "DragonflyRoomReverb.vst3"
+                }
+              ]
+            }
+          ]
         }
       }
     },
@@ -469,6 +677,14 @@
             "groesse": 10646528,
             "blake2b": "0ba9951175bdd8c2d4757d66c4dd5d17f1798928f39d5b216ca0e5fb9c5aaf1e",
             "datei": "ChowTapeModel-Win-64bit-2.11.4.exe"
+          }
+        },
+        "linux-x64": {
+          "selbst": {
+            "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/releases/download/v2.11.4/ChowTapeModel-Linux-x64-2.11.4.deb",
+            "groesse": 5112948,
+            "blake2b": "8a70d9b0e32564dfdb8c35eada87a06f19431d586a96f8fe16cd7518bf3b7efc",
+            "datei": "ChowTapeModel-Linux-x64-2.11.4.deb"
           }
         }
       }
@@ -497,6 +713,14 @@
             "blake2b": "0c1d34eb2c6e3e1204c3068781fc4901f0752974fcf03aedf8ad67313bd6df6f",
             "datei": "ChowCentaur-Win-1.4.0.exe"
           }
+        },
+        "linux-x64": {
+          "selbst": {
+            "url": "https://github.com/jatinchowdhury18/KlonCentaur/releases/download/v1.4.0/ChowCentaur-Linux-x64-1.4.0.deb",
+            "groesse": 2523664,
+            "blake2b": "11657b4b862a1723909737136e47ba9e2510d2f9547b710ed6bf5dafaf658709",
+            "datei": "ChowCentaur-Linux-x64-1.4.0.deb"
+          }
         }
       }
     },
@@ -523,6 +747,14 @@
             "groesse": 7958887,
             "blake2b": "f585c5e1d341bef8031beb757850a4416ff8b0ae13189c2f8078e8c974ccda02",
             "datei": "ChowMatrix-Win-1.3.0.exe"
+          }
+        },
+        "linux-x64": {
+          "selbst": {
+            "url": "https://github.com/Chowdhury-DSP/ChowMatrix/releases/download/v1.3.0/ChowMatrix-Linux-x64-1.3.0.deb",
+            "groesse": 2990012,
+            "blake2b": "cb6371bef51ec1838afb08a2f4ee1f1601c986093b97d40d18efbb202ada1d4c",
+            "datei": "ChowMatrix-Linux-x64-1.3.0.deb"
           }
         }
       }
