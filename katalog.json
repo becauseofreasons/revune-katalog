@@ -1,0 +1,74 @@
+{
+  "format": "revune-pluginkatalog",
+  "formatVersion": 1,
+  "nummer": 3,
+  "stand": "2026-11-30T12:00:00Z",
+  "plugins": [
+    {
+      "id": "f-klangmacher",
+      "name": "F. Klangmacher",
+      "projekt": "BecauseOfReasons",
+      "art": "instrument",
+      "webseite": "https://github.com/becauseofreasons/f-klangmacher",
+      "lizenz": { "spdx": "MIT", "name": "MIT License", "url": "https://github.com/becauseofreasons/f-klangmacher/blob/main/LICENSE" },
+      "text": {
+        "de": "Kombi-Keyboard von 1979 als schaltungsnahe Emulation: Poli, Strings und Mono-Synthesizer spielen gleichzeitig.",
+        "en": "A 1979 combo keyboard as a circuit-level emulation: Poly, Strings and a mono synthesizer play at once."
+      },
+      "version": "1.1.0",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            { "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-linux.zip",
+              "art": "zip", "groesse": 605769,
+              "blake2b": "faab476309de2d0b7db9f708095ec27b62d1b39dabbf2fda359d990c3d57364a",
+              "entpackt": 1621369,
+              "teile": [ { "aus": "FKlangmacher.vst3", "ziel": "vst3", "name": "FKlangmacher.vst3" } ] }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            { "url": "https://github.com/becauseofreasons/f-klangmacher/releases/download/v1.1.0/FKlangmacher-1.1.0-windows.zip",
+              "art": "zip", "groesse": 1914915,
+              "blake2b": "b24a244c4602335952eef5a729c44248410c64d4efa2018acfdef10192b65269",
+              "entpackt": 4957636,
+              "teile": [ { "aus": "FKlangmacher.vst3", "ziel": "vst3", "name": "FKlangmacher.vst3" } ] }
+          ]
+        }
+      }
+    },
+    {
+      "id": "tiracon",
+      "name": "Tiracon",
+      "projekt": "BecauseOfReasons",
+      "art": "instrument",
+      "webseite": "https://github.com/becauseofreasons/tiracon",
+      "lizenz": { "spdx": "MIT", "name": "MIT License", "url": "https://github.com/becauseofreasons/tiracon/blob/main/LICENSE" },
+      "text": {
+        "de": "Emulation des Tiracon 6V, eines sechsstimmigen Analogsynthesizers aus der DDR: Original-Firmware auf einem emulierten Z80 und ein Modell der analogen Stimmen.",
+        "en": "Emulation of the Tiracon 6V, a six-voice analog synthesizer from the GDR: original firmware on an emulated Z80 plus a model of the analog voices."
+      },
+      "version": "1.0.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            { "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-linux.zip",
+              "art": "zip", "groesse": 724845,
+              "blake2b": "60b78c64bfa4ac4d0d3eaa63b77e005b1a1c9fc5610d6bdb0eb3df6a28daa8b9",
+              "entpackt": 1970520,
+              "teile": [ { "aus": "Tiracon.vst3", "ziel": "vst3", "name": "Tiracon.vst3" } ] }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            { "url": "https://github.com/becauseofreasons/tiracon/releases/download/v1.0.1/Tiracon-1.0.1-windows.zip",
+              "art": "zip", "groesse": 2139799,
+              "blake2b": "b532312bb1cb3b03d18ac40d7a5f5e1cb10c93e8107b028cac963112a0e35547",
+              "entpackt": 5507694,
+              "teile": [ { "aus": "Tiracon.vst3", "ziel": "vst3", "name": "Tiracon.vst3" } ] }
+          ]
+        }
+      }
+    }
+  ]
+}
