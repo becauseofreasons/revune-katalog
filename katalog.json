@@ -1,8 +1,8 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 11,
-  "stand": "2026-12-01T03:00:00Z",
+  "nummer": 12,
+  "stand": "2026-12-01T06:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
@@ -20,8 +20,8 @@
         "url": "https://github.com/becauseofreasons/f-klangmacher/blob/main/LICENSE"
       },
       "text": {
-        "de": "Kombi-Keyboard von 1979 als schaltungsnahe Emulation: Poli, Strings und Mono-Synthesizer spielen gleichzeitig.",
-        "en": "A 1979 combo keyboard as a circuit-level emulation: Poly, Strings and a mono synthesizer play at once."
+        "de": "Kombi-Keyboard von 1979: Poly, Strings und Mono-Synth gleichzeitig.",
+        "en": "1979 combo keyboard: poly, strings and mono synth at once."
       },
       "version": "1.1.0",
       "plattformen": {
@@ -79,8 +79,8 @@
         "url": "https://github.com/becauseofreasons/tiracon/blob/main/LICENSE"
       },
       "text": {
-        "de": "Emulation des Tiracon 6V, eines sechsstimmigen Analogsynthesizers aus der DDR: Original-Firmware auf einem emulierten Z80 und ein Modell der analogen Stimmen.",
-        "en": "Emulation of the Tiracon 6V, a six-voice analog synthesizer from the GDR: original firmware on an emulated Z80 plus a model of the analog voices."
+        "de": "Sechsstimmiger Analogsynth aus der DDR, mit Original-Firmware.",
+        "en": "Six-voice analog synth from the GDR, with original firmware."
       },
       "version": "1.0.1",
       "plattformen": {
@@ -138,8 +138,8 @@
         "url": "https://github.com/becauseofreasons/8-Bus/blob/main/LICENSE"
       },
       "text": {
-        "de": "Kanalzug eines analogen 8-Bus-Pults der 90er als schaltungsnahe Emulation: bis zu acht Kanalzüge hintereinander je Instanz.",
-        "en": "Channel strip of a 90s analog 8-bus console as a circuit-level emulation: up to eight strips in series per instance."
+        "de": "Kanalzug eines analogen 8-Bus-Pults der 90er.",
+        "en": "Channel strip of a 90s analog 8-bus console."
       },
       "version": "1.0.0",
       "plattformen": {
@@ -194,8 +194,8 @@
         "url": "https://github.com/surge-synthesizer/surge/blob/main/LICENSE"
       },
       "text": {
-        "de": "Hybrider Synthesizer mit Wavetable-, FM- und virtuell-analogen Oszillatoren, vielen Filtern und Effekten und über 2000 Presets. Dazu kommt „Surge XT Effects“ mit allen Effekten als eigenes Plugin.",
-        "en": "Hybrid synthesizer with wavetable, FM and virtual-analog oscillators, many filters and effects and more than 2000 presets. Comes with “Surge XT Effects”, all effects as a separate plugin."
+        "de": "Hybrid-Synth mit Wavetable, FM und VA, über 2000 Presets.",
+        "en": "Hybrid synth with wavetable, FM and VA, over 2000 presets."
       },
       "version": "1.3.4",
       "plattformen": {
@@ -288,8 +288,8 @@
         "url": "https://github.com/asb2m10/dexed/blob/master/LICENSE"
       },
       "text": {
-        "de": "FM-Synthesizer im Stil der 80er mit sechs Operatoren und 32 Algorithmen; liest Klangbänke im SysEx-Format und bringt viele Bänke mit.",
-        "en": "80s-style FM synthesizer with six operators and 32 algorithms; reads SysEx sound banks and ships with many banks."
+        "de": "FM-Synth mit sechs Operatoren, liest SysEx-Bänke.",
+        "en": "FM synth with six operators, reads SysEx banks."
       },
       "version": "1.1.1",
       "kennung": [
@@ -347,8 +347,8 @@
         "url": "https://github.com/TheWaveWarden/odin2/blob/master/LICENSE"
       },
       "text": {
-        "de": "Polyphoner Synthesizer mit drei Oszillatoren, zwei Filtern, Modulationsmatrix, Arpeggiator und Effekten; analoge, Wavetable-, FM- und Chiptune-Klänge.",
-        "en": "Polyphonic synthesizer with three oscillators, two filters, a modulation matrix, arpeggiator and effects; analog, wavetable, FM and chiptune sounds."
+        "de": "Polysynth mit drei Oszillatoren, zwei Filtern und Arpeggiator.",
+        "en": "Polysynth with three oscillators, two filters and arpeggiator."
       },
       "version": "2.4.1",
       "plattformen": {
@@ -393,8 +393,8 @@
         "url": "https://github.com/surge-synthesizer/OB-Xf/blob/main/LICENSE"
       },
       "text": {
-        "de": "Virtuell-analoger Polysynth im Stil der frühen 80er mit zwei Oszillatoren, stufenlos überblendbarem Multimode-Filter und leichter Verstimmung je Stimme.",
-        "en": "Early-80s-style virtual analog polysynth with two oscillators, a continuously blendable multimode filter and subtle per-voice detuning."
+        "de": "Virtuell-analoger Polysynth im Stil der frühen 80er.",
+        "en": "Virtual analog polysynth in early-80s style."
       },
       "version": "1.0.3",
       "plattformen": {
@@ -449,8 +449,8 @@
         "url": "https://github.com/DISTRHO/Cardinal/blob/main/LICENSE"
       },
       "text": {
-        "de": "Modulares Synthesizer-System als Plugin mit Hunderten freier Module, die sich beliebig verkabeln lassen; hat Audio-Eingänge und dient so auch als Effekt.",
-        "en": "Modular synthesizer system as a plugin with hundreds of free modules to patch freely; it has audio inputs, so it works as an effect too."
+        "de": "Modulares System mit Hunderten Modulen, auch als Effekt.",
+        "en": "Modular system with hundreds of modules, also as an effect."
       },
       "version": "26.02",
       "plattformen": {
@@ -505,8 +505,8 @@
         "url": "https://github.com/sfztools/sfizz-ui/blob/develop/LICENSE"
       },
       "text": {
-        "de": "Sampler für Instrumente im offenen SFZ-Format; spielt auch große Bibliotheken direkt von der Platte. Die Klangbibliotheken lädt man selbst.",
-        "en": "Sampler for instruments in the open SFZ format; streams even large libraries from disk. Sound libraries are loaded separately."
+        "de": "Sampler für SFZ-Instrumente.",
+        "en": "Sampler for SFZ instruments."
       },
       "version": "1.2.3",
       "plattformen": {
@@ -533,8 +533,8 @@
         "url": "https://github.com/tiagolr/ripplerx/blob/master/LICENSE"
       },
       "text": {
-        "de": "Physikalisch modellierter Synthesizer: zwei gekoppelte Resonatoren, angeregt von Schlegel und Rauschen, für Schlag-, Saiten-, Membran- und Glockenklänge.",
-        "en": "Physically modeled synthesizer: two coupled resonators, excited by a mallet and noise, for percussive, string, membrane and bell sounds."
+        "de": "Physikalisch modellierte Schlag-, Saiten- und Glockenklänge.",
+        "en": "Physically modeled percussion, string and bell sounds."
       },
       "version": "1.5.19",
       "kennung": [
@@ -592,8 +592,8 @@
         "url": "https://github.com/michaelwillis/dragonfly-reverb/blob/master/LICENSE"
       },
       "text": {
-        "de": "Vier Hallgeräte als eigene Plugins: Saal, Raum, Platte und frühe Reflexionen, mit vielen Voreinstellungen.",
-        "en": "Four reverbs as separate plugins: hall, room, plate and early reflections, with many presets."
+        "de": "Vier Hallgeräte: Saal, Raum, Platte, frühe Reflexionen.",
+        "en": "Four reverbs: hall, room, plate, early reflections."
       },
       "version": "3.2.10",
       "plattformen": {
@@ -678,8 +678,8 @@
         "url": "https://github.com/jatinchowdhury18/AnalogTapeModel/blob/master/LICENSE"
       },
       "text": {
-        "de": "Physikalisches Modell einer Bandmaschine: Sättigung, Magnetisierung, Bandverluste, Gleichlaufschwankungen und Kompression.",
-        "en": "Physical model of a reel-to-reel tape machine: saturation, magnetic hysteresis, tape loss, wow and flutter, and compression."
+        "de": "Bandmaschine: Sättigung, Bandverluste, Gleichlauf.",
+        "en": "Tape machine: saturation, tape loss, wow and flutter."
       },
       "version": "2.11.4",
       "plattformen": {
@@ -714,8 +714,8 @@
         "url": "https://github.com/jatinchowdhury18/KlonCentaur/blob/master/LICENSE"
       },
       "text": {
-        "de": "Transparentes Overdrive-Pedal, schaltungsnah nachgebildet; wahlweise klassisch berechnet oder über ein neuronales Netz.",
-        "en": "Transparent overdrive pedal modeled from its circuit; computed either traditionally or with a neural network."
+        "de": "Transparentes Overdrive-Pedal.",
+        "en": "Transparent overdrive pedal."
       },
       "version": "1.4.0",
       "plattformen": {
@@ -750,8 +750,8 @@
         "url": "https://github.com/Chowdhury-DSP/ChowMatrix/blob/main/LICENSE"
       },
       "text": {
-        "de": "Delay, dessen Verzögerungsleitungen sich zu einem verzweigten Baum anordnen lassen; jede mit eigenem Filter, Sättigung und Modulation.",
-        "en": "Delay whose delay lines branch into a tree; each with its own filter, distortion and modulation."
+        "de": "Delay mit verzweigten Verzögerungsleitungen.",
+        "en": "Delay with branching delay lines."
       },
       "version": "1.3.0",
       "plattformen": {
@@ -789,8 +789,8 @@
         "url": "https://github.com/attilammagyar/js80p/blob/main/LICENSE.txt"
       },
       "text": {
-        "de": "Polyphoner Synthesizer mit zwei Oszillatoren für additive Synthese, FM und Ringmodulation, Filtern, Effekten und vielen Hüllkurven und LFOs; ausgelegt aufs Spielen mit MIDI-Spielhilfen.",
-        "en": "Polyphonic synthesizer with two oscillators for additive synthesis, FM and ring modulation, filters, effects and many envelopes and LFOs; built for playing with MIDI controllers."
+        "de": "Polysynth mit additiver Synthese, FM und vielen Modulatoren.",
+        "en": "Polysynth with additive synthesis, FM and many modulators."
       },
       "version": "4.1.1",
       "plattformen": {
@@ -845,8 +845,8 @@
         "url": "https://github.com/khrykin/BlackBird/blob/main/LICENSE.txt"
       },
       "text": {
-        "de": "Schlichter, eigenwilliger Synthesizer mit analog anmutendem Klang und wenigen Reglern.",
-        "en": "Simple, peculiar synthesizer with an analog-like sound and only a few controls."
+        "de": "Schlichter Synth mit analogem Klang.",
+        "en": "Simple synth with an analog sound."
       },
       "version": "0.1.0",
       "plattformen": {
@@ -876,8 +876,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines virtuell-analogen Synthesizers der späten 90er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Osirus/roms, unter Windows Dokumente\\The Usual Suspects\\Osirus\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a late-90s virtual analog synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Osirus/roms, on Windows Documents\\The Usual Suspects\\Osirus\\roms (the plugin creates it on first start)."
+        "de": "Virtuell-analoger Synth der späten 90er. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "Late-90s virtual analog synth. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -935,8 +935,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines virtuell-analogen Synthesizers der 2000er mit Wavetable- und dichten Sägezahn-Oszillatoren, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/OsTIrus/roms, unter Windows Dokumente\\The Usual Suspects\\OsTIrus\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a 2000s virtual analog synthesizer with wavetable and dense sawtooth oscillators, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/OsTIrus/roms, on Windows Documents\\The Usual Suspects\\OsTIrus\\roms (the plugin creates it on first start)."
+        "de": "Virtuell-analoger Synth der 2000er mit Wavetables. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "2000s virtual analog synth with wavetables. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -994,8 +994,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines virtuell-analogen Synthesizers von 1999, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Vavra/roms, unter Windows Dokumente\\The Usual Suspects\\Vavra\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a 1999 virtual analog synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Vavra/roms, on Windows Documents\\The Usual Suspects\\Vavra\\roms (the plugin creates it on first start)."
+        "de": "Virtuell-analoger Synth von 1999. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "1999 virtual analog synth. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -1053,8 +1053,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines Wavetable-Synthesizers der späten 90er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Xenia/roms, unter Windows Dokumente\\The Usual Suspects\\Xenia\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a late-90s wavetable synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Xenia/roms, on Windows Documents\\The Usual Suspects\\Xenia\\roms (the plugin creates it on first start)."
+        "de": "Wavetable-Synth der späten 90er. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "Late-90s wavetable synth. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -1112,8 +1112,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines vierfach multitimbralen virtuell-analogen Synthesizers der frühen 2000er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/NodalRed2x/roms, unter Windows Dokumente\\The Usual Suspects\\NodalRed2x\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a four-part multitimbral virtual analog synthesizer of the early 2000s, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/NodalRed2x/roms, on Windows Documents\\The Usual Suspects\\NodalRed2x\\roms (the plugin creates it on first start)."
+        "de": "Vierfach multitimbraler VA-Synth der frühen 2000er. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "Four-part multitimbral VA synth of the early 2000s. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -1171,8 +1171,8 @@
         "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Emulation eines virtuell-analogen Synthesizers der späten 90er, bekannt für seine dichten, verstimmten Sägezahn-Klänge, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/JE8086/roms, unter Windows Dokumente\\The Usual Suspects\\JE8086\\roms (das Plugin legt ihn beim ersten Start an).",
-        "en": "Emulation of a late-90s virtual analog synthesizer known for its dense, detuned sawtooth sounds, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/JE8086/roms, on Windows Documents\\The Usual Suspects\\JE8086\\roms (the plugin creates it on first start)."
+        "de": "VA-Synth der späten 90er mit dichten Sägezahnklängen. Benötigt eine eigene ROM-Datei des Originalgeräts.",
+        "en": "Late-90s VA synth with dense saw sounds. Requires your own ROM file of the original device."
       },
       "version": "2.2.28",
       "plattformen": {
@@ -1227,8 +1227,8 @@
         "url": "https://github.com/quamplex/geonkick/blob/main/LICENSE"
       },
       "text": {
-        "de": "Synthesizer für Perkussion: Bassdrums, Snares, Becken und Effektklänge aus Oszillatoren und Rauschen, mit Hüllkurven und Kits.",
-        "en": "Percussion synthesizer: kicks, snares, cymbals and effect sounds from oscillators and noise, with envelopes and kits."
+        "de": "Drum-Synth für Kicks, Snares und Becken.",
+        "en": "Drum synth for kicks, snares and cymbals."
       },
       "version": "3.9.1",
       "plattformen": {
@@ -1276,8 +1276,8 @@
         "url": "https://github.com/hyperfocusdsp/bombo/blob/master/LICENSE"
       },
       "text": {
-        "de": "Bassdrum-Instrument: eine Stimme, dahinter Verzerrung, Delay, Hall, Filter und Ducking in frei wählbarer Reihenfolge.",
-        "en": "Kick drum instrument: one voice followed by drive, delay, reverb, filter and ducking in any order."
+        "de": "Bassdrum mit Verzerrung, Delay, Hall und Filter.",
+        "en": "Kick drum with drive, delay, reverb and filter."
       },
       "version": "1.0.1",
       "plattformen": {
@@ -1335,8 +1335,8 @@
         "url": "https://github.com/Archie3d/aeolus_plugin/blob/master/LICENSE.txt"
       },
       "text": {
-        "de": "Pfeifenorgel aus additiver Synthese: mehrere Manuale und Pedal, Register einzeln schaltbar, mit Raumklang.",
-        "en": "Pipe organ from additive synthesis: several manuals and pedal, individually switchable stops, with room sound."
+        "de": "Pfeifenorgel mit Manualen, Pedal und Registern.",
+        "en": "Pipe organ with manuals, pedal and stops."
       },
       "version": "0.3.0",
       "plattformen": {
@@ -1394,8 +1394,8 @@
         "url": "https://github.com/smiarx/aelapse/blob/develop/LICENSE"
       },
       "text": {
-        "de": "Bandecho und Federhall in einem Effekt, mit Bandsättigung, Gleichlaufschwankungen und Rückkopplung.",
-        "en": "Tape delay and spring reverb in one effect, with tape saturation, wow and flutter and feedback."
+        "de": "Bandecho und Federhall.",
+        "en": "Tape delay and spring reverb."
       },
       "version": "1.0.1",
       "plattformen": {
@@ -1443,8 +1443,8 @@
         "url": "https://github.com/cvde/RoomReverb/blob/main/LICENSE"
       },
       "text": {
-        "de": "Algorithmischer Hall für Räume von klein bis groß; mono oder stereo hinein, stereo hinaus, mit vielen Voreinstellungen.",
-        "en": "Algorithmic reverb for small to large rooms; mono or stereo in, stereo out, with many presets."
+        "de": "Algorithmischer Raumhall.",
+        "en": "Algorithmic room reverb."
       },
       "version": "1.4.1",
       "plattformen": {
@@ -1502,8 +1502,8 @@
         "url": "https://github.com/tote-bag-labs/valentine/blob/main/LICENSE"
       },
       "text": {
-        "de": "Kompressor, der pumpen und atmen soll, mit Sättigung und Bitreduktion.",
-        "en": "Compressor meant to pump and breathe, with saturation and bit reduction."
+        "de": "Pumpender Kompressor mit Sättigung.",
+        "en": "Pumping compressor with saturation."
       },
       "version": "1.0.1",
       "plattformen": {
@@ -1548,8 +1548,8 @@
         "url": "https://github.com/ZL-Audio/ZLEComp/blob/legacy/LICENSE"
       },
       "text": {
-        "de": "Kompressor mit ausführlicher Einstellung von Pegelerkennung und Kennlinie.",
-        "en": "Compressor with detailed control over level detection and curve."
+        "de": "Kompressor mit feiner Kennlinie.",
+        "en": "Compressor with a detailed curve."
       },
       "version": "0.2.3",
       "plattformen": {
@@ -1576,8 +1576,8 @@
         "url": "https://github.com/calgoheen/cStop/blob/main/LICENSE.md"
       },
       "text": {
-        "de": "Bandstopp-Effekt: bremst das Signal ab wie ein anhaltendes Tonband und fährt es wieder an.",
-        "en": "Tape stop effect: slows the signal down like a stopping tape machine and spins it back up."
+        "de": "Bandstopp-Effekt.",
+        "en": "Tape stop effect."
       },
       "version": "2.0.1",
       "plattformen": {
@@ -1604,8 +1604,8 @@
         "url": "https://github.com/tobanteAudio/modEQ/blob/master/LICENSE.md"
       },
       "text": {
-        "de": "EQ mit Modulation: Die Bänder lassen sich über LFOs bewegen.",
-        "en": "EQ with modulation: the bands can be moved by LFOs."
+        "de": "EQ mit LFO-modulierten Bändern.",
+        "en": "EQ with LFO-modulated bands."
       },
       "version": "0.4.0",
       "plattformen": {
@@ -1648,8 +1648,8 @@
         "url": "https://www.gnu.org/licenses/gpl-3.0.html"
       },
       "text": {
-        "de": "Mehrere hundert Effekte in einem Plugin: Hall, Echo, Kompressoren, Sättigung, Filter, EQs und viele kleine Klangwerkzeuge, jedes mit wenigen Reglern.",
-        "en": "Several hundred effects in one plugin: reverb, echo, compressors, saturation, filters, EQs and many small sound tools, each with only a few controls."
+        "de": "Hunderte kleine Effekte in einem Plugin.",
+        "en": "Hundreds of small effects in one plugin."
       },
       "version": "laufender Bau",
       "plattformen": {
