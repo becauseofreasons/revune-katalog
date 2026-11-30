@@ -1,8 +1,8 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 7,
-  "stand": "2026-11-30T22:00:00Z",
+  "nummer": 8,
+  "stand": "2026-11-30T23:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
@@ -756,6 +756,73 @@
             "blake2b": "cb6371bef51ec1838afb08a2f4ee1f1601c986093b97d40d18efbb202ada1d4c",
             "datei": "ChowMatrix-Linux-x64-1.3.0.deb"
           }
+        }
+      }
+    }
+  ],
+  "ungeprueft": [
+    {
+      "id": "airwindows-consolidated",
+      "ungeprueft": true,
+      "name": "Airwindows Consolidated",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB44746872616C4658"
+      ],
+      "projekt": "Airwindows / airwin2rack",
+      "art": "effekt",
+      "webseite": "https://github.com/baconpaul/airwin2rack",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License v3.0",
+        "url": "https://www.gnu.org/licenses/gpl-3.0.html"
+      },
+      "text": {
+        "de": "Mehrere hundert Effekte in einem Plugin: Hall, Echo, Kompressoren, Sättigung, Filter, EQs und viele kleine Klangwerkzeuge, jedes mit wenigen Reglern.",
+        "en": "Several hundred effects in one plugin: reverb, echo, compressors, saturation, filters, EQs and many small sound tools, each with only a few controls."
+      },
+      "version": "laufender Bau",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "github": {
+                "repo": "baconpaul/airwin2rack",
+                "tag": "DAWPlugin",
+                "muster": "AirwindowsConsolidated-*-Linux.zip"
+              },
+              "hoechstens": 150000000,
+              "art": "zip",
+              "entpackt": 100000000,
+              "teile": [
+                {
+                  "aus": "awcons-products/Airwindows Consolidated.vst3",
+                  "ziel": "vst3",
+                  "name": "Airwindows Consolidated.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "github": {
+                "repo": "baconpaul/airwin2rack",
+                "tag": "DAWPlugin",
+                "muster": "AirwindowsConsolidated-*-Windows.zip"
+              },
+              "hoechstens": 150000000,
+              "art": "zip",
+              "entpackt": 100000000,
+              "teile": [
+                {
+                  "aus": "Airwindows Consolidated.vst3",
+                  "ziel": "vst3",
+                  "name": "Airwindows Consolidated.vst3"
+                }
+              ]
+            }
+          ]
         }
       }
     }
