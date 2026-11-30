@@ -1,8 +1,8 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 9,
-  "stand": "2026-12-01T00:30:00Z",
+  "nummer": 10,
+  "stand": "2026-12-01T02:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
@@ -769,6 +769,824 @@
             "groesse": 2990012,
             "blake2b": "cb6371bef51ec1838afb08a2f4ee1f1601c986093b97d40d18efbb202ada1d4c",
             "datei": "ChowMatrix-Linux-x64-1.3.0.deb"
+          }
+        }
+      }
+    },
+    {
+      "id": "js80p",
+      "name": "JS80P",
+      "kennung": [
+        "vst3:00565354414D4A386A73383070000000"
+      ],
+      "projekt": "Attila M. Magyar",
+      "art": "instrument",
+      "kategorie": "synthesizer",
+      "webseite": "https://github.com/attilammagyar/js80p",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/attilammagyar/js80p/blob/main/LICENSE.txt"
+      },
+      "text": {
+        "de": "Polyphoner Synthesizer mit zwei Oszillatoren für additive Synthese, FM und Ringmodulation, Filtern, Effekten und vielen Hüllkurven und LFOs; ausgelegt aufs Spielen mit MIDI-Spielhilfen.",
+        "en": "Polyphonic synthesizer with two oscillators for additive synthesis, FM and ring modulation, filters, effects and many envelopes and LFOs; built for playing with MIDI controllers."
+      },
+      "version": "4.1.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/attilammagyar/js80p/releases/download/v4.1.1/js80p-4_1_1-sse2-vst3_bundle.zip",
+              "art": "zip",
+              "groesse": 24456415,
+              "blake2b": "bdb2620379c0770fc6595753332e9201eaf83fdab628f35c8911e599b98de239",
+              "entpackt": 43487609,
+              "teile": [
+                {
+                  "aus": "js80p-4_1_1-sse2-vst3_bundle/js80p.vst3",
+                  "ziel": "vst3",
+                  "name": "js80p.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/attilammagyar/js80p/releases/download/v4.1.1/js80p-4_1_1-sse2-vst3_bundle.zip",
+              "art": "zip",
+              "groesse": 24456415,
+              "blake2b": "bdb2620379c0770fc6595753332e9201eaf83fdab628f35c8911e599b98de239",
+              "entpackt": 43487609,
+              "teile": [
+                {
+                  "aus": "js80p-4_1_1-sse2-vst3_bundle/js80p.vst3",
+                  "ziel": "vst3",
+                  "name": "js80p.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "blackbird",
+      "name": "BlackBird",
+      "projekt": "Roman Khrykin",
+      "art": "instrument",
+      "kategorie": "synthesizer",
+      "webseite": "https://github.com/khrykin/BlackBird",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/khrykin/BlackBird/blob/main/LICENSE.txt"
+      },
+      "text": {
+        "de": "Schlichter, eigenwilliger Synthesizer mit analog anmutendem Klang und wenigen Reglern.",
+        "en": "Simple, peculiar synthesizer with an analog-like sound and only a few controls."
+      },
+      "version": "0.1.0",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/khrykin/BlackBird/releases/download/v0.1.0/BlackBird-0.1.0-windows-x64.exe",
+            "groesse": 4189654,
+            "blake2b": "8810d71f549be0eeae26d2f8e9e3771f66f59a05a390167830920b3cde3de64a",
+            "datei": "BlackBird-0.1.0-windows-x64.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "osirus",
+      "name": "Osirus",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB5475735054757356"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines virtuell-analogen Synthesizers der späten 90er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Osirus/roms, unter Windows Dokumente\\The Usual Suspects\\Osirus\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a late-90s virtual analog synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Osirus/roms, on Windows Documents\\The Usual Suspects\\Osirus\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Osirus-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 15500378,
+              "blake2b": "d7ca40db532d746ef725505e0f7b71c43b45b2dc07fb9acd1b1557cb9d12b3c8",
+              "entpackt": 32861034,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/Osirus.vst3",
+                  "ziel": "vst3",
+                  "name": "Osirus.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Osirus-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 14503654,
+              "blake2b": "e4c34b21f8cfa5ff5abac26fb8cb324d40c06bd477602bf7e65bb875b3962c58",
+              "entpackt": 29918653,
+              "teile": [
+                {
+                  "aus": "Osirus.vst3",
+                  "ziel": "vst3",
+                  "name": "Osirus.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "ostirus",
+      "name": "OsTIrus",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB5475735054746970"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines virtuell-analogen Synthesizers der 2000er mit Wavetable- und dichten Sägezahn-Oszillatoren, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/OsTIrus/roms, unter Windows Dokumente\\The Usual Suspects\\OsTIrus\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a 2000s virtual analog synthesizer with wavetable and dense sawtooth oscillators, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/OsTIrus/roms, on Windows Documents\\The Usual Suspects\\OsTIrus\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-OsTIrus-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 39545681,
+              "blake2b": "556098661b6d886233c2f5508e59c7f8895ef97ec86bccefbda94c7e11e3eee4",
+              "entpackt": 57812710,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/OsTIrus.vst3",
+                  "ziel": "vst3",
+                  "name": "OsTIrus.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-OsTIrus-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 38552605,
+              "blake2b": "c4ac5e39ef5789674b2e134d782684ee954b6d953e2cb970306cce8486ff8c79",
+              "entpackt": 54844353,
+              "teile": [
+                {
+                  "aus": "OsTIrus.vst3",
+                  "ziel": "vst3",
+                  "name": "OsTIrus.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "vavra",
+      "name": "Vavra",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB54757350546D7173"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines virtuell-analogen Synthesizers von 1999, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Vavra/roms, unter Windows Dokumente\\The Usual Suspects\\Vavra\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a 1999 virtual analog synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Vavra/roms, on Windows Documents\\The Usual Suspects\\Vavra\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Vavra-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 18562442,
+              "blake2b": "dce9130bdd993a4b0f18077c0da23a97d011ef79f1ed72d19dbf0bbc37485549",
+              "entpackt": 37208782,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/Vavra.vst3",
+                  "ziel": "vst3",
+                  "name": "Vavra.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Vavra-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 17467801,
+              "blake2b": "203af0ca480c7b23ff68783481bfa0a007ede66de25d858d24b846395e642149",
+              "entpackt": 33938361,
+              "teile": [
+                {
+                  "aus": "Vavra.vst3",
+                  "ziel": "vst3",
+                  "name": "Vavra.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "xenia",
+      "name": "Xenia",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB5475735054787473"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines Wavetable-Synthesizers der späten 90er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/Xenia/roms, unter Windows Dokumente\\The Usual Suspects\\Xenia\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a late-90s wavetable synthesizer, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/Xenia/roms, on Windows Documents\\The Usual Suspects\\Xenia\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Xenia-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 22453878,
+              "blake2b": "8ff8f58670e1be500f962b7ac739a2a0ba73073c4521b883194024055daa7948",
+              "entpackt": 41653206,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/Xenia.vst3",
+                  "ziel": "vst3",
+                  "name": "Xenia.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-Xenia-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 21355549,
+              "blake2b": "b63d9b5be3f50f77e77f4517789036d706902853b84969edcb31390ed348e0d4",
+              "entpackt": 38329785,
+              "teile": [
+                {
+                  "aus": "Xenia.vst3",
+                  "ziel": "vst3",
+                  "name": "Xenia.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "nodal-red-2x",
+      "name": "Nodal Red 2x",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB54757350546E3278"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines vierfach multitimbralen virtuell-analogen Synthesizers der frühen 2000er, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/NodalRed2x/roms, unter Windows Dokumente\\The Usual Suspects\\NodalRed2x\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a four-part multitimbral virtual analog synthesizer of the early 2000s, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/NodalRed2x/roms, on Windows Documents\\The Usual Suspects\\NodalRed2x\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-NodalRed2x-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 22394186,
+              "blake2b": "b64e565bb75cc9b0f1d6e036116f14944a0da2bb7bf6fb47efb560b81c9cdcfe",
+              "entpackt": 40044130,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/NodalRed2x.vst3",
+                  "ziel": "vst3",
+                  "name": "NodalRed2x.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-NodalRed2x-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 21320526,
+              "blake2b": "56c5e474551e0c79bcc9196db2256835b145803a6dbc5f2e064b5a8eff5349ea",
+              "entpackt": 36809677,
+              "teile": [
+                {
+                  "aus": "NodalRed2x.vst3",
+                  "ziel": "vst3",
+                  "name": "NodalRed2x.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "je-8086",
+      "name": "JE-8086",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB54757350546A7076"
+      ],
+      "projekt": "The Usual Suspects (gearmulator)",
+      "art": "instrument",
+      "kategorie": "emulation",
+      "webseite": "https://github.com/dsp56300/gearmulator",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/dsp56300/gearmulator/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Emulation eines virtuell-analogen Synthesizers der späten 90er, bekannt für seine dichten, verstimmten Sägezahn-Klänge, nachgebildet bis hinunter auf seinen Signalprozessor. Benötigt eine eigene ROM-Datei des Originalgeräts. Revune liefert keine ROMs. Die Datei kommt in den Ordner „roms“ des Plugins: unter Linux ~/.local/share/The Usual Suspects/JE8086/roms, unter Windows Dokumente\\The Usual Suspects\\JE8086\\roms (das Plugin legt ihn beim ersten Start an).",
+        "en": "Emulation of a late-90s virtual analog synthesizer known for its dense, detuned sawtooth sounds, recreated down to its signal processor. Requires your own ROM file of the original device. Revune ships no ROMs. Put the file into the plugin's “roms” folder: on Linux ~/.local/share/The Usual Suspects/JE8086/roms, on Windows Documents\\The Usual Suspects\\JE8086\\roms (the plugin creates it on first start)."
+      },
+      "version": "2.2.28",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-JE8086-VST3-2.2.28-Linux_x86_64.zip",
+              "art": "zip",
+              "groesse": 23743359,
+              "blake2b": "e5a3802c3deb301901aa4c1010fc215f96d528e3f458dcafb58332b1cb1dbb55",
+              "entpackt": 40447082,
+              "teile": [
+                {
+                  "aus": "usr/local/lib/vst3/JE8086.vst3",
+                  "ziel": "vst3",
+                  "name": "JE8086.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/dsp56300/gearmulator/releases/download/2.2.28/TheUsualSuspects-JE8086-VST3-2.2.28-win64.zip",
+              "art": "zip",
+              "groesse": 22746504,
+              "blake2b": "69ecd0d0143da4bc9b9c1c6c2a3b0291d02d8afdb1be1e61a6a998c669257ff3",
+              "entpackt": 37205437,
+              "teile": [
+                {
+                  "aus": "JE8086.vst3",
+                  "ziel": "vst3",
+                  "name": "JE8086.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "geonkick",
+      "name": "Geonkick",
+      "projekt": "Iurie Nistor (Quamplex)",
+      "art": "instrument",
+      "kategorie": "drums",
+      "webseite": "https://github.com/quamplex/geonkick",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/quamplex/geonkick/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Synthesizer für Perkussion: Bassdrums, Snares, Becken und Effektklänge aus Oszillatoren und Rauschen, mit Hüllkurven und Kits.",
+        "en": "Percussion synthesizer: kicks, snares, cymbals and effect sounds from oscillators and noise, with envelopes and kits."
+      },
+      "version": "3.9.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.1/GNULinux_binaries_v3.9.1_basic.zip",
+              "art": "zip",
+              "groesse": 3557134,
+              "blake2b": "6ddfd693e301a8ce331b17b45f726e9b0926f4ca2a59fe49fa285fef67fc3152",
+              "entpackt": 2618504,
+              "teile": [
+                {
+                  "aus": "GNULinux_binaries_v3.9.1_basic/lib/vst3/Geonkick.vst3",
+                  "ziel": "vst3",
+                  "name": "Geonkick.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/quamplex/geonkick/releases/download/v3.9.1/GeonkickWindowsInstaller-v3.9.1-x86_64_basic.exe",
+            "groesse": 15471105,
+            "blake2b": "004d51564c563414cd4b17ce0476ff8b8d12d2cac90fa7aea6ea954432e98895",
+            "datei": "GeonkickWindowsInstaller-v3.9.1-x86_64_basic.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "bombo",
+      "name": "Bombo",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB48666473426F6D62"
+      ],
+      "projekt": "Hyperfocus DSP",
+      "art": "instrument",
+      "kategorie": "drums",
+      "webseite": "https://github.com/hyperfocusdsp/bombo",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/hyperfocusdsp/bombo/blob/master/LICENSE"
+      },
+      "text": {
+        "de": "Bassdrum-Instrument: eine Stimme, dahinter Verzerrung, Delay, Hall, Filter und Ducking in frei wählbarer Reihenfolge.",
+        "en": "Kick drum instrument: one voice followed by drive, delay, reverb, filter and ducking in any order."
+      },
+      "version": "1.0.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-linux-x86_64.zip",
+              "art": "zip",
+              "groesse": 28024400,
+              "blake2b": "82d4aebbe1eb4eb05c164f1f03d59b627661ec0acd9c7b67f70bdba38b2a7f58",
+              "entpackt": 16698690,
+              "teile": [
+                {
+                  "aus": "bombo-1.0-linux-x86_64/Bombo.vst3",
+                  "ziel": "vst3",
+                  "name": "Bombo.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/hyperfocusdsp/bombo/releases/download/v1.0.1/bombo-windows-x86_64.zip",
+              "art": "zip",
+              "groesse": 23856272,
+              "blake2b": "1fd03e3d555a0a4f03b0c5da6e5ea43715840ea9a6e32f25a55924ca826d4fc6",
+              "entpackt": 13055090,
+              "teile": [
+                {
+                  "aus": "bombo-1.0-win64/Bombo.vst3",
+                  "ziel": "vst3",
+                  "name": "Bombo.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "aeolus",
+      "name": "Aeolus",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB4172626545366865"
+      ],
+      "projekt": "Arthur Benilov",
+      "art": "instrument",
+      "kategorie": "tasten",
+      "webseite": "https://github.com/Archie3d/aeolus_plugin",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/Archie3d/aeolus_plugin/blob/master/LICENSE.txt"
+      },
+      "text": {
+        "de": "Pfeifenorgel aus additiver Synthese: mehrere Manuale und Pedal, Register einzeln schaltbar, mit Raumklang.",
+        "en": "Pipe organ from additive synthesis: several manuals and pedal, individually switchable stops, with room sound."
+      },
+      "version": "0.3.0",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/Archie3d/aeolus_plugin/releases/download/v0.3.0/Aeolus-vst3-linux-0.3.0.zip",
+              "art": "zip",
+              "groesse": 8596224,
+              "blake2b": "4c9ebf597c8fc4c9e2aeb3e28fc9cc1ba02ef3dd94d6e11f529c6ac9055d4828",
+              "entpackt": 23120067,
+              "teile": [
+                {
+                  "aus": "Aeolus.vst3",
+                  "ziel": "vst3",
+                  "name": "Aeolus.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/Archie3d/aeolus_plugin/releases/download/v0.3.0/Aeolus-vst3-win64-0.3.0.zip",
+              "art": "zip",
+              "groesse": 7440215,
+              "blake2b": "35bcb3c96b4b3d915e457d398f418f3f4d9d73528fda6b4153eea982d12492d9",
+              "entpackt": 18782292,
+              "teile": [
+                {
+                  "aus": "Aeolus.vst3",
+                  "ziel": "vst3",
+                  "name": "Aeolus.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "aelapse",
+      "name": "Aelapse",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB5361756441657468"
+      ],
+      "projekt": "smiarx",
+      "art": "effekt",
+      "kategorie": "delay",
+      "webseite": "https://github.com/smiarx/aelapse",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/smiarx/aelapse/blob/develop/LICENSE"
+      },
+      "text": {
+        "de": "Bandecho und Federhall in einem Effekt, mit Bandsättigung, Gleichlaufschwankungen und Rückkopplung.",
+        "en": "Tape delay and spring reverb in one effect, with tape saturation, wow and flutter and feedback."
+      },
+      "version": "1.0.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Linux.zip",
+              "art": "zip",
+              "groesse": 3257006,
+              "blake2b": "9a8f41a73045b3a66395860baf38f2dfc8842b5fa25b0d28ed2d86a2e2ab08ec",
+              "entpackt": 3750262,
+              "teile": [
+                {
+                  "aus": "VST3/Aelapse.vst3",
+                  "ziel": "vst3",
+                  "name": "Aelapse.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/smiarx/aelapse/releases/download/v1.0.1/Aelapse-Windows.exe",
+            "groesse": 3347120,
+            "blake2b": "1e33406c6e4970b4db7b7d3e84230433033f59ade9626d66eaeee562396a8a46",
+            "datei": "Aelapse-Windows.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "roomreverb",
+      "name": "Room Reverb",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB4564737045727270"
+      ],
+      "projekt": "cvde",
+      "art": "effekt",
+      "kategorie": "hall",
+      "webseite": "https://github.com/cvde/RoomReverb",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/cvde/RoomReverb/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Algorithmischer Hall für Räume von klein bis groß; mono oder stereo hinein, stereo hinaus, mit vielen Voreinstellungen.",
+        "en": "Algorithmic reverb for small to large rooms; mono or stereo in, stereo out, with many presets."
+      },
+      "version": "1.4.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Linux-Plugin-Files.zip",
+              "art": "zip",
+              "groesse": 6828455,
+              "blake2b": "5585905f66ba8a01bacafaf8aab84273d0ffaa430010203297f4df5a9a064c81",
+              "entpackt": 5689204,
+              "teile": [
+                {
+                  "aus": "VST3/RoomReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "RoomReverb.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/cvde/RoomReverb/releases/download/v1.4.1/RoomReverb-1.4.1-Windows-Plugin-Files.zip",
+              "art": "zip",
+              "groesse": 8243434,
+              "blake2b": "52563125be2f2970d3cc9b929dff1a68da0791aa99378d5e2d3b44b4c72faeab",
+              "entpackt": 6360650,
+              "teile": [
+                {
+                  "aus": "VST3/RoomReverb.vst3",
+                  "ziel": "vst3",
+                  "name": "RoomReverb.vst3"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "valentine",
+      "name": "Valentine",
+      "kennung": [
+        "vst3:ABCDEF019182FAEB56616C6E56303031"
+      ],
+      "projekt": "Tote Bag Labs",
+      "art": "effekt",
+      "kategorie": "dynamik",
+      "webseite": "https://github.com/tote-bag-labs/valentine",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/tote-bag-labs/valentine/blob/main/LICENSE"
+      },
+      "text": {
+        "de": "Kompressor, der pumpen und atmen soll, mit Sättigung und Bitreduktion.",
+        "en": "Compressor meant to pump and breathe, with saturation and bit reduction."
+      },
+      "version": "1.0.1",
+      "plattformen": {
+        "linux-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/tote-bag-labs/valentine/releases/download/v1.0.1/valentine-1.0.1-Linux.zip",
+              "art": "zip",
+              "groesse": 14473485,
+              "blake2b": "30f6144506a6d6d62113e3d33d81efc375a9fe1b53ff1b63beff05d83ffb24e8",
+              "entpackt": 4523926,
+              "teile": [
+                {
+                  "aus": "VST3/Valentine.vst3",
+                  "ziel": "vst3",
+                  "name": "Valentine.vst3"
+                }
+              ]
+            }
+          ]
+        },
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/tote-bag-labs/valentine/releases/download/v1.0.1/valentine-1.0.1-windows.exe",
+            "groesse": 2792291,
+            "blake2b": "243f9036e4ab95d8cc41d9dfc9871ed3e807ca349944034346c7c5feed5ff8d2",
+            "datei": "valentine-1.0.1-windows.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "zlecomp",
+      "name": "ZLEComp",
+      "projekt": "ZL Audio",
+      "art": "effekt",
+      "kategorie": "dynamik",
+      "webseite": "https://github.com/ZL-Audio/ZLEComp",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/ZL-Audio/ZLEComp/blob/legacy/LICENSE"
+      },
+      "text": {
+        "de": "Kompressor mit ausführlicher Einstellung von Pegelerkennung und Kennlinie.",
+        "en": "Compressor with detailed control over level detection and curve."
+      },
+      "version": "0.2.3",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/ZL-Audio/ZLEComp/releases/download/0.2.3/ZLEComp-0.2.3.exe",
+            "groesse": 2700967,
+            "blake2b": "a0671ce544982a0c51319304e19c0b2e0c784143d9bed33b198ddc9dd0f5e3da",
+            "datei": "ZLEComp-0.2.3.exe"
+          }
+        }
+      }
+    },
+    {
+      "id": "cstop",
+      "name": "cStop",
+      "projekt": "calgoheen",
+      "art": "effekt",
+      "kategorie": "modulation",
+      "webseite": "https://github.com/calgoheen/cStop",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/calgoheen/cStop/blob/main/LICENSE.md"
+      },
+      "text": {
+        "de": "Bandstopp-Effekt: bremst das Signal ab wie ein anhaltendes Tonband und fährt es wieder an.",
+        "en": "Tape stop effect: slows the signal down like a stopping tape machine and spins it back up."
+      },
+      "version": "2.0.1",
+      "plattformen": {
+        "windows-x64": {
+          "selbst": {
+            "url": "https://github.com/calgoheen/cStop/releases/download/2.0.1/cStop.v2.0.1.exe",
+            "groesse": 5907258,
+            "blake2b": "708b02e9256c6370c22723009f17649322b831a09819c194b35902ef1ca77c6b",
+            "datei": "cStop.v2.0.1.exe"
           }
         }
       }

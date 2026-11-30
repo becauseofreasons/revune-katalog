@@ -1,3 +1,3 @@
 revune-signatur 1
 schluessel 16cd44bcb0fe410b
-ed25519 We5BRu5QWXqN4B3YB/XWnmK510YK+BwgnUb7m6R2F9kjYcahYBWNsPe7Qu7oqWfAhID+IppuLhTichzRsTgYCQ==
+ed25519 3iKCdwNa73HdUv1b3bdoO2+Xcz1XwtG2DhEDNto1Lox1HfJOHtE33pmqtoOFkGDGqewv+SkYkErf3PkjsjgGAw==
