@@ -1,8 +1,8 @@
 {
   "format": "revune-pluginkatalog",
   "formatVersion": 1,
-  "nummer": 10,
-  "stand": "2026-12-01T02:00:00Z",
+  "nummer": 11,
+  "stand": "2026-12-01T03:00:00Z",
   "plugins": [
     {
       "id": "f-klangmacher",
@@ -1588,6 +1588,44 @@
             "blake2b": "708b02e9256c6370c22723009f17649322b831a09819c194b35902ef1ca77c6b",
             "datei": "cStop.v2.0.1.exe"
           }
+        }
+      }
+    },
+    {
+      "id": "modeq",
+      "name": "modEQ",
+      "projekt": "tobanteAudio",
+      "art": "effekt",
+      "kategorie": "eq-filter",
+      "webseite": "https://github.com/tobanteAudio/modEQ",
+      "lizenz": {
+        "spdx": "GPL-3.0-only",
+        "name": "GNU General Public License 3.0",
+        "url": "https://github.com/tobanteAudio/modEQ/blob/master/LICENSE.md"
+      },
+      "text": {
+        "de": "EQ mit Modulation: Die Bänder lassen sich über LFOs bewegen.",
+        "en": "EQ with modulation: the bands can be moved by LFOs."
+      },
+      "version": "0.4.0",
+      "plattformen": {
+        "windows-x64": {
+          "downloads": [
+            {
+              "url": "https://github.com/tobanteAudio/modEQ/releases/download/v0.4.0/modEQ-v0.4.0-win64.zip",
+              "art": "zip",
+              "groesse": 3719312,
+              "blake2b": "162d8a6a84b1d96f3083e943ea84bf975b1cfd528b339104c30e65876e369d1b",
+              "entpackt": 5190656,
+              "teile": [
+                {
+                  "aus": "modEQ-v0.4.0-win64/modEQ.vst3",
+                  "ziel": "vst3",
+                  "name": "modEQ.vst3"
+                }
+              ]
+            }
+          ]
         }
       }
     }
